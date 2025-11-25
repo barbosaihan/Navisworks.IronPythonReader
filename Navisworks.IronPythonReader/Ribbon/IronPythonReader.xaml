@@ -13,6 +13,12 @@
                                       ShowText="True"
                                       Text="Run Script"
                                       Orientation="Vertical" />
+				<local:NWRibbonButton x:Uid="StartMcpCommand"
+                                      Id="StartMcpCommand"
+                                      Size="Large"
+                                      ShowText="True"
+                                      Text="Start MCP"
+                                      Orientation="Vertical" />
 			</RibbonPanelSource>
 		</RibbonPanel>
 	</RibbonTab>
